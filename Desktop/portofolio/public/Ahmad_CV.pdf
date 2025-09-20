@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 1200
+>>
+stream
+BT
+/F1 16 Tf
+50 720 Td
+(Muhammad Ahmad - Full Stack Developer & AI Specialist) Tj
+0 -30 Td
+/F1 12 Tf
+(Email: ranaahmadaslam@gmail.com) Tj
+0 -20 Td
+(Phone: +92 314 3696063) Tj
+0 -20 Td
+(GitHub: https://github.com/AhmadAslam07) Tj
+0 -40 Td
+/F1 14 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -25 Td
+/F1 11 Tf
+(Highly motivated and detail-oriented programmer with hands-on experience) Tj
+0 -15 Td
+(in Web Development and AI solutions. Proficient in React.js, Laravel,) Tj
+0 -15 Td
+(and modern technologies, delivering innovative solutions that exceed expectations.) Tj
+0 -30 Td
+/F1 14 Tf
+(KEY PROJECTS) Tj
+0 -25 Td
+/F1 12 Tf
+(• Instant Arabic - Arabic Learning Platform) Tj
+0 -15 Td
+/F1 11 Tf
+(  Interactive web application for Arabic language learning) Tj
+0 -20 Td
+/F1 12 Tf
+(• E-Health System - Healthcare Management) Tj
+0 -15 Td
+/F1 11 Tf
+(  Comprehensive healthcare management system) Tj
+0 -20 Td
+/F1 12 Tf
+(• AI Job Search System - Career Platform) Tj
+0 -15 Td
+/F1 11 Tf
+(  AI-powered job matching and career guidance platform) Tj
+0 -30 Td
+/F1 14 Tf
+(TECHNICAL SKILLS) Tj
+0 -25 Td
+/F1 11 Tf
+(• Frontend: React.js, HTML5, CSS3, JavaScript, TypeScript) Tj
+0 -15 Td
+(• Backend: Laravel, PHP, Node.js) Tj
+0 -15 Td
+(• Database: MySQL, PostgreSQL) Tj
+0 -15 Td
+(• AI/ML: Machine Learning, Natural Language Processing) Tj
+0 -15 Td
+(• Tools: Git, Docker, VS Code) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000274 00000 n 
+0000001527 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1625
+%%EOF
